@@ -1,0 +1,486 @@
+html, body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    box-sizing: border-box;
+    background-color: #A7DADC;
+}
+
+.container {
+    padding: 5px;
+    margin-right: 5px;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-areas: "header nestedgrid1"
+                         "main main"
+                         "logos logos"
+                         "infopic1 content1"
+                         "content2 infopic2"
+                         "gallery-title gallery-title"
+                         "gallery-section gallery-section"
+                         "footer footer";
+    text-align: center;
+}
+
+#header{
+    grid-area: header;
+    background-color: #E63746;
+    display: flex; /* Makes content align properly */
+    align-items: center; /* Centers content vertically */
+    padding: 5px;
+}
+
+#header img {
+    width: 200px;
+    height: 160px;
+    align-content: center;
+}
+
+#header h2 {
+    color: white; /* Makes text white so it shows on red background */
+    font-family: monospace;
+    font-size: 48px; /* Makes it bigger */
+    margin: 0; /* Removes default margin */
+    margin-left: 20px; /* Adds space between logo and text */
+}
+
+#nestedgrid1 {
+    grid-area: nestedgrid1;  
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-areas: "home accomodation restaurants attrgallery";
+    background-color: #447A9C;
+    color: white;
+    font-size: 20px;
+    align-content: center;
+    width: 837px;
+}
+
+#nestedgrid1 a {
+    color: white; /* Makes links white */
+    text-decoration: none; /* Removes underline */ 
+}
+
+#home {
+  grid-area: home;
+  padding: 5px;
+  transition: transform .2s;
+  margin: 0 auto;
+}
+
+#home:hover {
+  transform: scale(1.25);
+}
+
+#accomodation {
+    grid-area: accomodation;
+    padding: 5px;
+  transition: transform .2s;
+  margin: 0 auto;
+}
+
+#accomodation:hover {
+  transform: scale(1.25);
+}
+
+#restaurants {
+    grid-area: restaurants;
+     padding: 5px;
+  transition: transform .2s;
+  margin: 0 auto;
+}
+
+#restaurants:hover {
+  transform: scale(1.25);
+}
+
+#attrgallery {
+    grid-area: attrgallery; 
+     padding: 5px;
+  transition: transform .2s;
+  margin: 0 auto;
+}
+
+#attrgallery:hover {
+  transform: scale(1.25);
+}
+
+#main {
+    grid-area: main;
+    background-image: url("Images/img_japan.jpg");
+    background-size: cover;
+    background-position: center center;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    height: 61vh;
+    width: 98vw;
+    overflow-x: hidden;
+    overflow-y: hidden;
+    text-align: center;
+    font-size: 40px;
+    color: white;
+}
+
+#main h1 {
+  font-size: 30px;
+  transition: transform 1s;
+  margin: 0;
+  text-shadow: 2px 2px 5px black;
+}
+
+#main a {
+    color: white;
+  text-shadow: 2px 2px 5px black;
+}
+
+#main h1:hover {
+  transform: scale(1.25);
+}
+
+#main h3 {
+  font-size: 20px;
+  text-align:center;
+}
+
+#logos {
+    grid-area: logos;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-areas: "hom accom restaur attrgall";
+}
+
+#logos a {
+    text-decoration: none;
+    display: block;
+}
+
+#logos a:hover div {
+    transform: scale(1.1);
+    transition: transform 0.3s;
+}
+
+#hom {
+    grid-area: hom;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    margin-left: 100px;
+    width: 200px;
+    height: 200px;
+    background-image: url("Images/homlogo.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    border: 3px solid white;
+    box-shadow: 0 0 10px darkgreen;
+}
+
+#accom {
+    grid-area: accom;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    margin-left: 70px;
+    width: 200px;
+    height: 200px;
+    background-image: url("Images/accomlogo.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    border: 3px solid white;
+    box-shadow: 0 0 10px darkgreen;
+}
+
+#restaur {
+    grid-area: restaur;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    margin-left: 30px;
+    width: 200px;
+    height: 200px;
+    background-image: url("Images/restaurlogo.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    border: 3px solid white;
+    box-shadow: 0 0 10px darkgreen;
+}
+
+#attrgall {
+    grid-area: attrgall;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    width: 200px;
+    height: 200px;
+    background-image: url("Images/attrgalllogo.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    border: 3px solid white;
+    box-shadow: 0 0 10px darkgreen;
+}
+
+#infopic1 {
+    grid-area: infopic1; /* Places this in the infopic1 grid area */
+    padding: 20px; /* Adds space around the image */
+    display: flex; /* Allows centering */
+    align-items: center; /* Centers image vertically */
+    justify-content: center; /* Centers image horizontally */
+    position: relative; /* Allows positioning the overlay box */
+}
+
+#infopic1 img {
+    width: 100%; /* Makes image fill its container */
+    max-width: 500px; /* Stops image from getting bigger than 500px */
+    height: auto; /* Keeps image proportions correct */
+    border-radius: 10px; /* Rounds the image corners */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* Adds a subtle shadow */
+    border: 5px solid #447A9C; /* Adds colored border around image */
+}
+#content1 {
+    grid-area: content1; /* Places this in the content1 grid area */
+    padding: 40px; /* Adds space around the text */
+    text-align: left; /* Aligns text to the left */
+    display: flex; /* Allows flexible layout */
+    flex-direction: column; /* Stacks content vertically */
+    justify-content: center; /* Centers content vertically */
+}
+
+#content1 h2 {
+    font-size: 36px; /* Makes heading bigger */
+    margin-bottom: 20px; /* Adds space below heading */
+    text-align: center; /* Centers the heading */
+}
+
+#content1 p {
+    font-size: 16px; /* Sets paragraph text size */
+    line-height: 1.8; /* Adds space between lines for easier reading */
+    text-align: justify; /* Makes text align on both sides */
+    max-width: 600px; /* Limits text width for better reading */
+    margin: 0 auto; /* Centers the text block */
+}
+
+#content2 {
+    grid-area: content2; /* Places this in the content2 grid area */
+    padding: 40px; /* Adds space around the text */
+    text-align: left; /* Aligns text to the left */
+    display: flex; /* Allows flexible layout */
+    flex-direction: column; /* Stacks content vertically */
+    justify-content: center; /* Centers content vertically */
+}
+
+#content2 h2 {
+    font-size: 36px; /* Makes heading bigger */
+    margin-bottom: 20px; /* Adds space below heading */
+    text-align: center; /* Centers the heading */
+}
+
+#content2 p {
+    font-size: 16px; /* Sets paragraph text size */
+    line-height: 1.8; /* Adds space between lines for easier reading */
+    text-align: justify; /* Makes text align on both sides */
+    max-width: 600px; /* Limits text width for better reading */
+    margin: 0 auto; /* Centers the text block */
+}
+
+#infopic2 {
+    grid-area: infopic2; /* Places this in the infopic2 grid area */
+    padding: 20px; /* Adds space around the image */
+    display: flex; /* Allows centering */
+    align-items: center; /* Centers image vertically */
+    justify-content: center; /* Centers image horizontally */
+    position: relative; /* Allows positioning the overlay box */
+}
+
+#infopic2 img {
+    width: 100%; /* Makes image fill its container */
+    max-width: 500px; /* Stops image from getting bigger than 500px */
+    height: auto; /* Keeps image proportions correct */
+    border-radius: 10px; /* Rounds the image corners */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* Adds a subtle shadow */
+    border: 5px solid #447A9C; /* Adds colored border around image */
+}
+
+/*ACCOMADATION PAGE*/
+#accom-intro {
+    grid-column: 1 / -1; /* Spans full width */
+    padding: 40px;
+    text-align: center;
+    font-size: 18px;
+}
+
+.accom-section {
+    grid-column: 1 / -1; /* Spans full width */
+    padding: 20px;
+}
+
+.accom-section h2 {
+    text-align: center;
+    background-color: #447A9C;
+    color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.accom-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr; /* 4 columns */
+    grid-gap: 20px; /* Space between boxes */
+}
+
+.accom-box {
+    background-color: white;
+    padding: 10px;
+    border: 2px solid #447A9C;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.accom-box img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Makes images fill the space nicely */
+    border-radius: 5px;
+}
+
+.accom-box p {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/*RESTAURANTS PAGE*/
+.restaurant-section {
+    grid-column: 1 / -1; /* Spans full width */
+    padding: 20px;
+}
+
+.restaurant-section h2 {
+    text-align: center;
+    background-color: #447A9C;
+    color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.restaurant-grid {
+    display: flex; /* Changes from grid to flex for horizontal scrolling */
+    grid-gap: 20px; /* Space between boxes */
+    overflow-x: auto; /* Adds horizontal scroll bar */
+    padding-bottom: 10px; /* Space for scrollbar */
+}
+
+.restaurant-box {
+    background-color: white;
+    padding: 10px;
+    border: 2px solid #447A9C;
+    border-radius: 5px;
+    text-align: center;
+    min-width: 300px; /* Sets minimum width so boxes don't shrink */
+    flex-shrink: 0; /* Prevents boxes from getting smaller */
+}
+
+.restaurant-box img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Makes images fill the space nicely */
+    border-radius: 5px;
+}
+
+.restaurant-box p {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.restaurant-grid {
+    display: flex;
+    grid-gap: 20px;
+    overflow-x: auto; /* This creates the scrollbar */
+    padding-bottom: 10px;
+}
+
+/*ATTRGALLERY PAGE*/
+#gallery-title {
+    grid-column: 1 / -1; /* Spans full width */
+    padding: 40px;
+    text-align: center;
+    background-color: #447A9C;
+    color: white;
+}
+
+#gallery-title h1 {
+    font-size: 48px;
+    margin: 0;
+}
+
+#gallery-title p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.gallery-section {
+    grid-column: 1 / -1; /* Spans full width */
+    padding: 20px;
+}
+
+.gallery-section h2 {
+    text-align: center;
+    background-color: #447A9C;
+    color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; /* 3 columns */
+    grid-gap: 20px; /* Space between boxes */
+}
+
+.gallery-box {
+    background-color: white;
+    border: 2px solid #447A9C;
+    border-radius: 5px;
+    overflow: hidden; /* Keeps image inside the border */
+    text-align: center;
+}
+
+.gallery-box img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover; /* Makes images fill the space nicely */
+}
+
+.gallery-box p {
+    padding: 10px;
+    font-weight: bold;
+    background-color: #A7DADC;
+}
+
+
+#footer {
+    grid-area: footer;
+    text-align: center;
+    width: 1223px;
+    background-color: #E63746;
+    padding: 20px; /* Adds padding inside footer */
+}
+
+#footer h3 {
+    margin: 10px 0; /* Adds spacing around text */
+    color: black; /* Makes text visible */
+}
+
+#footer a{
+    margin-top: 10px; /* Adds space above the icon */
+    position: relative;
+    left: -40%;
+    top: -25%;
+}
+
+#footer img {
+    width: 42px;
+    height: 42px;
+}
+
+
